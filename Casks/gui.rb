@@ -1,6 +1,6 @@
 cask "gui" do
-  version "0.1.0-alpha.32"
-  sha256 "02d6de2e847604d371bd26cc318b5057e751bc16f34d71f1b6971f299c9fa38b"
+  version "0.1.0-alpha.33"
+  sha256 "ca018483a0e8e3d516b6f24a9f94f844fbbd019137cf47e301c63467e8fdcb39"
 
   url "https://usegui.com/releases/Gui-#{version}-arm64.dmg"
   name "Gui"
