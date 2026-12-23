@@ -1,8 +1,11 @@
 cask "gui" do
-  version "0.1.0-alpha.47"
-  sha256 "6cbfe07907d99eb31953a6c1fbf738681f5cee00d2b06c317582ade1111027d4"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://usegui.com/releases/Gui-#{version}-arm64.dmg"
+  version "0.1.0-alpha.48"
+  sha256 arm:   "97ca2b39100206de17402ade6870f18a9e1ddaf9a58849deb0db5f82f73b4a45",
+         intel: "96bdc87706efa2baf50d162d5f67507b0cdfc865f9d410bbbfcc4230cfed5e72"
+
+  url "https://usegui.com/releases/Gui-#{version}-#{arch}.dmg"
   name "Gui"
   desc "Design real interfaces with AI coding agents"
   homepage "https://usegui.com/"
@@ -13,7 +16,6 @@ cask "gui" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Gui.app"
