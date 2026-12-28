@@ -1,9 +1,9 @@
 cask "gui" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0-alpha.57"
-  sha256 arm:   "4da16f471a1910b7f0ce3bca1385fc73353cb3812731f7ea6012f87f1a079d46",
-         intel: "63b1719ce3212fb7d45bdd354e2f8a69c8c75c843a500807bb188ea5144a198f"
+  version "0.1.0-alpha.58"
+  sha256 arm:   "ce2313eb39e84fd1f3850841a670bec706fad79979303ef65cc48c363492f4b4",
+         intel: "a96ebc8d57ec8a9e68da4772419c88b61740ff81f322dc125a1ade3ce2ca5f41"
 
   url "https://usegui.com/releases/Gui-#{version}-#{arch}.dmg"
   name "Gui"
